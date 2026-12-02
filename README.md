@@ -14,7 +14,7 @@ Event announcements on campus are scattered across Facebook pages, group chats a
 3. **Organizer dashboard:** Organizers create, edit and manage events, check attendance and post updates or reminders.
 ## Team
 - Michael Caralos (group leader)
-- Amanda Mesias
+- Amanda Mesias (documentation)
 - Russel Ruiz
 - Elana Montes
 - Charlim Oronia
