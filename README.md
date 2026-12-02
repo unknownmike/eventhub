@@ -15,7 +15,7 @@ Event announcements on campus are scattered across Facebook pages, group chats a
 ## Team
 - Michael Caralos (group leader)
 - Amanda Mesias (documentation)
-- Russel Ruiz
+- Russel Ruiz (BackEnd)
 - Elana Montes
 - Charlim Oronia
 - Jairo Sabudugo
